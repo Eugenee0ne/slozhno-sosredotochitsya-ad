@@ -11,14 +11,14 @@
 }
 @media (prefers-color-scheme: light) {
   :root:not(.theme-dark) {
-  --bg: #fff1f7;
-  --cover: url("../images/cover-image-light.png");
-  --ink: #353430;
-  --accent: #ff8dcb;
-  --heading: #353430;
-  --title: #ffc2e6;
-  --label: #353430;
-  --rec: none;
-  color-scheme: light;
+    --bg: #fff1f7;
+    --cover: url("../images/cover-image-light.png");
+    --ink: #353430;
+    --accent: #ff8dcb;
+    --heading: #353430;
+    --title: #ffc2e6;
+    --label: #353430;
+    --rec: none;
+    color-scheme: light;
   }
 }
